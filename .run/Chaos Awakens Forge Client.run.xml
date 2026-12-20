@@ -1,0 +1,17 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Chaos Awakens Forge Client" type="Application" factoryName="Application" singleton="false">
+    <option name="ALTERNATIVE_JRE_PATH" value="jbr-17" />
+    <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+    <envs>
+      <env name="MOD_CLASSES" value="mod_id%%../../build/classes/java/main;mod_id%%../../build/resources/main" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+    <module name="ChaosAwakens.forge.main" />
+    <option name="PROGRAM_PARAMETERS" value="@../../build/moddev/clientRunProgramArgs.txt" />
+    <option name="VM_PARAMETERS" value="@../../build/moddev/clientRunVmArgs.txt -Dfml.modFolders=mod_id%%../../build/classes/java/main;mod_id%%../../build/resources/main" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/forge/run/client" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
